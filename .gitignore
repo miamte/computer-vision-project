@@ -221,3 +221,6 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# MediaPipe 사전학습 모델 (실행 시 별도 다운로드)
+hand_landmarker.task
