@@ -6,7 +6,7 @@
 
 | 프로젝트 자료 | 바로가기 |
 | --- | --- |
-| 제안서 | [cv-proposal.md](cv-proposal.md) |
+| 제안서 | [20252405 나현서 기말 프로젝트 제안서.md](20252405%20%EB%82%98%ED%98%84%EC%84%9C%20%EA%B8%B0%EB%A7%90%20%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8%20%EC%A0%9C%EC%95%88%EC%84%9C.md) |
 | 중간보고서 | [mid-report.md](mid-report.md) |
 | 최종보고서 | [final-report.md](final-report.md) |
 | AI 활용 및 검수 | [최종보고서 8.3절](final-report.md#83-ai-활용-및-검수-과정) |
